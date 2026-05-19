@@ -1,0 +1,14 @@
+{
+  "name": "@winnimal-ui/theme",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.css",
+    "./index.css": "./index.css",
+    "./tokens.css": "./tokens.css",
+    "./base.css": "./base.css",
+    "./components.css": "./components.css",
+    "./treeview.css": "./treeview.css",
+    "./draglist.css": "./draglist.css"
+  }
+}

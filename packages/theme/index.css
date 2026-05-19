@@ -1,0 +1,11 @@
+/* winnimal-ui — vollständiges CSS-Paket
+   Import diese eine Datei um alle Styles zu erhalten:
+   Tokens, Reset, Buttons, Inputs, Cards, Badges, Tabellen, Alerts, uvm.
+
+   Dark Mode: <html data-theme="ember-noir"> setzen.
+*/
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
+@import './treeview.css';
+@import './draglist.css';

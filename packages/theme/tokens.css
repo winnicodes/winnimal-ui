@@ -1,0 +1,145 @@
+/* ============================================================
+   DESIGN TOKENS — winnimal-ui
+   Based on graemblV2 design system (paper-dawn / ember-noir)
+   ============================================================ */
+
+:root {
+  /* --- Primary color scale (Gold/Yellow) --- */
+  --wi-primary-50:  255 247 231;
+  --wi-primary-100: 253 237 203;
+  --wi-primary-200: 249 223 161;
+  --wi-primary-300: 243 205 119;
+  --wi-primary-400: 239 211 149;
+  --wi-primary-500: 222 184 99;
+  --wi-primary-600: 186 145 67;
+  --wi-primary-700: 140 107 44;
+  --wi-primary-800: 96  74  31;
+  --wi-primary-900: 64  49  20;
+
+  /* --- Neutral color scale (Warm gray) --- */
+  --wi-neutral-0:   255 255 255;
+  --wi-neutral-50:  247 247 246;
+  --wi-neutral-100: 239 239 237;
+  --wi-neutral-200: 222 221 218;
+  --wi-neutral-300: 199 197 193;
+  --wi-neutral-400: 164 164 164;
+  --wi-neutral-500: 127 126 122;
+  --wi-neutral-600: 95  94  91;
+  --wi-neutral-700: 75  74  72;
+  --wi-neutral-800: 38  38  37;
+  --wi-neutral-900: 19  19  19;
+
+  /* --- Semantic colors --- */
+  --wi-danger:  215 67  67;
+  --wi-success: 110 167 122;
+  --wi-warning: 214 154 52;
+  --wi-info:    95  143 224;
+
+  /* --- Light theme (paper-dawn) --- */
+  --wi-background: var(--wi-neutral-50);
+  --wi-surface:    var(--wi-neutral-0);
+  --wi-header:     var(--wi-neutral-100);
+  --wi-border:     var(--wi-neutral-300);
+  --wi-card:       var(--wi-neutral-0);
+  --wi-popover:    var(--wi-neutral-0);
+  --wi-input:      var(--wi-neutral-300);
+  --wi-hover:      var(--wi-neutral-100);
+  --wi-ring:       var(--wi-primary-500);
+  --wi-brand:      var(--wi-primary-400);
+  --wi-brand-dark: var(--wi-primary-700);
+  --wi-on-brand:   var(--wi-neutral-900);
+  --wi-text-main:  var(--wi-neutral-900);
+  --wi-text-muted: var(--wi-neutral-600);
+  --wi-radius:     0.625rem;
+
+  /* --- Shadows --- */
+  --wi-shadow-panel:  0 20px 34px -28px rgb(0 0 0 / 0.3);
+  --wi-shadow-raised: 0 12px 28px -18px rgb(0 0 0 / 0.32);
+
+  /* --- Typography --- */
+  --wi-font-size-2xs: 0.6875rem;
+  --wi-font-size-xs:  0.75rem;
+  --wi-font-size-sm:  0.875rem;
+  --wi-font-size-md:  1rem;
+  --wi-font-size-lg:  1.125rem;
+  --wi-font-size-xl:  1.25rem;
+  --wi-font-size-2xl: 1.5rem;
+  --wi-font-size-3xl: 1.875rem;
+
+  --wi-leading-tight:   1.2;
+  --wi-leading-normal:  1.45;
+  --wi-leading-relaxed: 1.6;
+
+  --wi-weight-regular:  400;
+  --wi-weight-medium:   500;
+  --wi-weight-semibold: 600;
+  --wi-weight-bold:     700;
+
+  /* --- Spacing (4px base) --- */
+  --wi-space-1:  0.25rem;
+  --wi-space-2:  0.5rem;
+  --wi-space-3:  0.75rem;
+  --wi-space-4:  1rem;
+  --wi-space-5:  1.25rem;
+  --wi-space-6:  1.5rem;
+  --wi-space-8:  2rem;
+  --wi-space-10: 2.5rem;
+  --wi-space-12: 3rem;
+  --wi-space-16: 4rem;
+  --wi-space-20: 5rem;
+
+  /* --- Border radii --- */
+  --wi-radius-sm: 0.375rem;
+  --wi-radius-md: 0.5rem;
+  --wi-radius-lg: 0.625rem;
+  --wi-radius-xl: 0.75rem;
+
+  /* --- Control sizing --- */
+  --wi-control-height:    2.5rem;
+  --wi-control-height-sm: 2rem;
+  --wi-control-height-lg: 2.75rem;
+  --wi-control-icon:      2.25rem;
+
+  /* --- Icon sizes --- */
+  --wi-icon-xs: 0.75rem;
+  --wi-icon-sm: 0.875rem;
+  --wi-icon-md: 1rem;
+  --wi-icon-lg: 1.25rem;
+  --wi-icon-xl: 1.5rem;
+
+  /* --- Motion --- */
+  --wi-ease-standard:   cubic-bezier(0.2, 0, 0, 1);
+  --wi-ease-emphasized: cubic-bezier(0.22, 1, 0.36, 1);
+  --wi-duration-fast: 120ms;
+  --wi-duration-base: 180ms;
+  --wi-duration-slow: 280ms;
+}
+
+/* ============================================================
+   DARK THEME — ember-noir
+   Toggle via: <html data-theme="ember-noir">
+   ============================================================ */
+[data-theme="ember-noir"] {
+  --wi-background: 35  39  46;
+  --wi-surface:    47  53  61;
+  --wi-header:     42  47  54;
+  --wi-border:     84  92  103;
+  --wi-card:       47  53  61;
+  --wi-popover:    47  53  61;
+  --wi-input:      90  98  109;
+  --wi-hover:      58  65  74;
+  --wi-ring:       255 229 158;
+  --wi-brand:      255 229 158;
+  --wi-brand-dark: 224 201 132;
+  --wi-on-brand:   35  39  46;
+  --wi-text-main:  234 234 234;
+  --wi-text-muted: 160 160 160;
+
+  --wi-danger:  248 113 113;
+  --wi-success: 34  197 94;
+  --wi-warning: 245 158 11;
+  --wi-info:    96  165 250;
+
+  --wi-shadow-panel:  0 18px 34px -24px rgb(0 0 0 / 0.72);
+  --wi-shadow-raised: 0 14px 26px -18px rgb(0 0 0 / 0.64);
+}

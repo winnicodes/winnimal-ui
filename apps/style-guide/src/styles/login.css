@@ -1,0 +1,153 @@
+/* ============================================================
+   LOGIN — Zentrierte Card, analog graembl LoginScreen
+   ============================================================ */
+
+.login-demo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100dvh - 3.25rem);
+  /* Negativer Margin hebt das padding von .main-content auf */
+  margin: calc(-1 * var(--wi-space-8));
+  padding: var(--wi-space-6);
+}
+
+.login-panel {
+  width: 100%;
+  max-width: 28rem;
+  padding: var(--wi-space-8);
+}
+
+@media (max-width: 640px) {
+  .login-panel { padding: var(--wi-space-6); }
+}
+
+/* Brand block */
+.login-brand-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--wi-space-3);
+  text-align: center;
+}
+
+/* Double-ring emblem */
+.login-brand-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--wi-space-20) + var(--wi-space-2));
+  height: calc(var(--wi-space-20) + var(--wi-space-2));
+  border-radius: 999px;
+  border: 1px solid rgb(var(--wi-brand) / 0.28);
+  background: rgb(var(--wi-header) / 0.84);
+}
+
+.login-brand-emblem-ring {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--wi-space-16);
+  height: var(--wi-space-16);
+  border-radius: 999px;
+  border: 1px solid rgb(var(--wi-brand) / 0.42);
+  background: rgb(var(--wi-background) / 0.46);
+}
+
+.login-brand-emblem-icon {
+  width: calc(var(--wi-space-8) + var(--wi-space-2));
+  height: calc(var(--wi-space-8) + var(--wi-space-2));
+  color: rgb(var(--wi-brand));
+  stroke-width: 1.5;
+}
+
+/* Brand copy */
+.login-brand-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--wi-space-1);
+}
+
+.login-brand-wordmark {
+  font-family: 'Pacifico', cursive;
+  font-size: var(--wi-font-size-3xl);
+  font-weight: 400;
+  color: rgb(var(--wi-text-main));
+}
+
+.login-brand-subline {
+  color: rgb(var(--wi-brand-dark));
+  font-size: var(--wi-font-size-sm);
+  font-weight: var(--wi-weight-semibold);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wi-space-5);
+  margin-top: var(--wi-space-8);
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wi-space-2);
+}
+
+.login-field-label {
+  display: block;
+  color: rgb(var(--wi-text-muted));
+  font-size: var(--wi-font-size-xs);
+  font-weight: var(--wi-weight-bold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Taller input, wie in graembl */
+.login-input {
+  height: calc(var(--wi-control-height-lg) + var(--wi-space-1));
+  font-size: var(--wi-font-size-md);
+}
+
+.login-input-group .input-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Error */
+.login-error {
+  display: flex;
+  align-items: center;
+  gap: var(--wi-space-2);
+  margin: 0;
+  color: rgb(var(--wi-danger));
+  font-size: var(--wi-font-size-xs);
+  font-weight: var(--wi-weight-medium);
+}
+
+/* Submit */
+.login-submit {
+  width: 100%;
+  height: calc(var(--wi-control-height-lg) + var(--wi-space-1));
+  font-size: var(--wi-font-size-md);
+  margin-top: var(--wi-space-2);
+}
+
+/* Footer */
+.login-footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wi-space-1);
+  margin-top: var(--wi-space-8);
+  text-align: center;
+}
+
+.login-footer-line {
+  margin: 0;
+  color: rgb(var(--wi-text-muted));
+  font-size: var(--wi-font-size-xs);
+}
