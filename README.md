@@ -38,16 +38,16 @@ Drop this into your `<head>` and you're done:
 ```html
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/YOUR-USERNAME/winnimal-ui@main/packages/theme/index.css"
+  href="https://cdn.jsdelivr.net/gh/winnicodes/winnimal-ui@main/packages/theme/index.css"
 />
 ```
 
-> Replace `YOUR-USERNAME` with your GitHub username. jsDelivr serves the file directly from this repo — no build step, no account needed.
+> jsDelivr serves the file directly from this repo — no build step, no account needed.
 
 ### Option B — JS/TS project (Vite, Next.js, etc.)
 
 ```bash
-npm install github:YOUR-USERNAME/winnimal-ui
+npm install github:winnicodes/winnimal-ui
 ```
 
 Then import once in your entry file:
